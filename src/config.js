@@ -28,6 +28,14 @@ export const CONFIG = {
     SPEED: 130, // px/s
   },
 
+  WATCHER: {
+    RADIUS: 18,
+    PATROL_SPEED: 110,
+    ALERT_SPEED: 175,
+    VISION_RANGE: 190,
+    ALERT_DURATION: 2.0,
+  },
+
   TARGET: {
     RADIUS: 11,
     POINTS: 100,
